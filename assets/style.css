@@ -112,6 +112,11 @@ main > section { position: relative; padding-block: clamp(88px, 11vw, 140px); }
 .hero-fact { display: flex; flex-wrap: wrap; gap: 10px; }
 .chip { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 999px; background: rgba(244, 231, 215, 0.07); box-shadow: inset 0 0 0 1px var(--line); font-size: 15px; color: var(--wool-soft); }
 .chip b { color: var(--wool); font-weight: 600; }
+.chip-map { text-decoration: none; min-height: 44px; transition: background-color 200ms ease, box-shadow 200ms ease, transform 160ms var(--ease-out); }
+.chip-map svg { width: 18px; height: 18px; color: var(--honey); flex: none; }
+@media (hover: hover) and (pointer: fine) { .chip-map:hover { background: rgba(230, 178, 94, 0.14); box-shadow: inset 0 0 0 1px rgba(230, 178, 94, 0.5); } }
+.chip-map:active { transform: scale(0.97); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .chip i { width: 8px; height: 8px; border-radius: 50%; background: var(--honey); display: inline-block; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
 
