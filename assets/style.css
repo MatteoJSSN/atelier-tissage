@@ -219,7 +219,7 @@ main > section { position: relative; padding-block: clamp(88px, 11vw, 140px); }
 @media (hover: hover) and (pointer: fine) { .lieu-photo:hover img { transform: scale(1.03); } }
 .lieu-photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 50%, rgba(36, 24, 21, 0.5)); pointer-events: none; }
 .lieu-text { display: flex; flex-direction: column; gap: 24px; }
-.place { font: 400 clamp(30px, 3.4vw, 46px)/1.08 var(--font-display); letter-spacing: -0.02em; }
+.place { font: 400 clamp(26px, 2.8vw, 38px)/1.2 var(--font-display); letter-spacing: -0.02em; }
 .place a { text-decoration: none; }
 .place em { font-style: normal; color: var(--honey); }
 .mini { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
@@ -233,6 +233,9 @@ main > section { position: relative; padding-block: clamp(88px, 11vw, 140px); }
 .how b { width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; background: rgba(230, 178, 94, 0.15); color: var(--honey); font: 400 16px/1 var(--font-display); }
 .mail-direct { font-size: 16px; color: var(--muted); }
 .mail-direct a { color: var(--wool); font-weight: 600; }
+.socials { display: flex; flex-wrap: wrap; gap: 8px 22px; }
+.socials a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; text-decoration: none; color: var(--wool-soft); }
+.socials svg { width: 20px; height: 20px; color: var(--honey); }
 .booking { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; padding: clamp(24px, 3vw, 40px); border-radius: 28px; background: linear-gradient(160deg, #4a2f28, #37241f); box-shadow: inset 0 0 0 1px var(--line), 0 40px 80px -30px rgba(0, 0, 0, 0.8); }
 .booking-title { grid-column: 1 / -1; font: 400 28px/1.2 var(--font-display); }
 .field { display: flex; flex-direction: column; gap: 8px; }
@@ -261,7 +264,7 @@ main > section { position: relative; padding-block: clamp(88px, 11vw, 140px); }
 .footer-col { display: flex; flex-direction: column; gap: 2px; font-size: 16px; }
 .footer-col h3 { font: 600 13px/1.4 var(--font-body); letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
 .footer-col a { text-decoration: none; padding: 10px 0; color: var(--wool-soft); }
-.footer .big { grid-column: 1 / -1; font: 400 clamp(48px, 11vw, 160px)/0.9 var(--font-display); letter-spacing: -0.03em; color: rgba(244, 231, 215, 0.08); margin-top: 32px; white-space: nowrap; overflow: hidden; }
+.footer .big { grid-column: 1 / -1; font: 400 clamp(36px, 8.6vw, 124px)/0.9 var(--font-display); letter-spacing: -0.03em; color: rgba(244, 231, 215, 0.08); margin-top: 32px; white-space: nowrap; overflow: hidden; }
 .credits { grid-column: 1 / -1; font-size: 13px; color: var(--muted); }
 
 /* ---------- Apparition des blocs ---------- */

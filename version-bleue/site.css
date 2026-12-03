@@ -155,7 +155,7 @@ a.photo { display: block; }
 .lieu-head { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--gutter); align-items: start; margin-bottom: 56px; }
 .lieu-head > div { grid-column: 1 / span 7; display: flex; flex-direction: column; gap: 24px; }
 .lieu-head .body { grid-column: 9 / span 4; }
-.type-moment { font: 400 clamp(44px, 7vw, 104px)/1.02 var(--font-display); letter-spacing: -0.03em; margin: 8px 0 0; }
+.type-moment { font: 400 clamp(32px, 4.4vw, 60px)/1.1 var(--font-display); letter-spacing: -0.03em; margin: 8px 0 0; }
 .type-moment a { text-decoration: none; }
 .type-moment em { font-style: italic; color: var(--rust-deep); }
 .trio { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--gutter); align-items: start; }
