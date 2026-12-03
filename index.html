@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="fr" data-type="place">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atelier du Tissage · Stages de tissage cocooning à Thiercelieux (77)</title>
+<meta name="description" content="Stages de tissage en tout petit groupe chez Fabienne, à La Tisserande, lieu-dit Thiercelieux en Seine-et-Marne. Métier à envergeur sur 2 jours ou cadre à tisser à la journée, 2 à 3 personnes par stage.">
+<meta name="page-type" content="place">
+<meta name="site-kind" content="other">
+<meta name="page-kind" content="place">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#241815">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Atelier du Tissage · Un atelier de tissage comme à la maison">
+<meta property="og:description" content="Deux jours pour monter une chaîne, l'enfiler et tisser votre première pièce. 2 à 3 personnes par stage, en Seine-et-Marne.">
+<meta property="og:image" content="assets/img/share.jpg">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css?v=13">
+<script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/" } }</script>
+</head>
+<body>
+<!-- « Veillée » : chocolat chaud, laine crème, miel, vieux rose. Young Serif + Figtree + Caveat (annotations à la main, comme sur le flyer).
+     Pelote 3D (Three.js) dans le héros, fil qui court jusqu'au bouton d'envoi, métier à tisser interactif. -->
+<div class="lamp" aria-hidden="true"></div>
+
+<header class="nav">
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Atelier du Tissage, retour en haut">
+      <svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="14" fill="#b2596a"/><g fill="none" stroke="#f4e7d7" stroke-width="1.4" stroke-linecap="round" opacity=".85"><path d="M7 13c7 3 15 3 22 0"/><path d="M5 19c8 4 18 4 26 0"/><path d="M8 25c6 3 14 3 20 0"/><path d="M14 5c-3 9-3 17 0 26"/></g><path d="M27 29c3 2 5 4 6 6" stroke="#e6b25e" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>
+      <span class="brand-name">Atelier du Tissage<small>La Tisserande</small></span>
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><i aria-hidden="true"></i><span>Menu</span></button>
+    <ul class="nav-links" id="menu">
+      <li><a href="#atelier"><span class="u">L'atelier</span></a></li>
+      <li><a href="#essayer"><span class="u">Essayer</span></a></li>
+      <li><a href="#stages"><span class="u">Les formules</span></a></li>
+      <li><a href="#lieu"><span class="u">Le lieu</span></a></li>
+      <li><a class="btn" href="#reserver">Réserver un stage</a></li>
+    </ul>
+  </div>
+</header>
+
+<svg class="thread-layer" aria-hidden="true" focusable="false"><path class="thread-ghost"/><path class="thread-path"/></svg>
+<svg class="needle" viewBox="0 0 64 12" aria-hidden="true" focusable="false">
+  <defs><linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2bb8a"/><stop offset=".5" stop-color="#f3d9b2"/><stop offset="1" stop-color="#a9764d"/></linearGradient></defs>
+  <path d="M1 6c0-3 2-4.6 5-4.6h44L63 6 50 10.6H6C3 10.6 1 9 1 6z" fill="url(#wood)" stroke="#7a5238" stroke-width=".6"/>
+  <ellipse cx="7" cy="6" rx="3.6" ry="1.7" fill="#241815"/>
+</svg>
+
+<main id="contenu">
+  <section class="hero" id="top" aria-labelledby="t-hero">
+    <div class="wrap">
+      <div class="hero-text" data-enter>
+        <span class="hand kicker">Apprenez chez les artisans</span>
+        <h1 id="t-hero">Un atelier de tissage <span class="soft">comme à la maison</span></h1>
+        <p class="lead">Chez Fabienne, à La Tisserande, on apprend à tisser à deux ou trois, au calme, entre les métiers et les pelotes. Et l'on repart avec sa création.</p>
+        <p class="hero-fact"><span class="chip"><i></i><b>2 à 3 personnes</b> par stage</span><span class="chip">Thiercelieux (77)</span><span class="chip">Dès <b>80 €</b> la journée</span></p>
+        <div class="hero-actions">
+          <a class="btn" href="#reserver">Réserver un stage <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
+          <a class="btn ghost" href="#stages">Voir les formules</a>
+        </div>
+      </div>
+      <div class="stage3d" data-pelote3d>
+        <svg class="fallback" viewBox="0 0 168 168" aria-hidden="true"><circle cx="84" cy="84" r="70" fill="#b2596a"/><g fill="none" stroke="#8e3a48" stroke-width="4" stroke-linecap="round"><path d="M22 58c34 18 90 18 124 0"/><path d="M15 84c38 22 100 22 138 0"/><path d="M22 112c34 18 90 18 124 0"/></g><g fill="none" stroke="#d08a8c" stroke-width="3" stroke-linecap="round"><path d="M58 18c-18 34-18 98 0 132"/><path d="M110 18c18 34 18 98 0 132"/><path d="M40 30c40 30 60 80 70 120"/></g></svg>
+        <p class="spin-hint hand" aria-hidden="true"><svg viewBox="0 0 46 30"><path d="M44 4C30 2 14 8 8 22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M3 15l5 8 8-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Faites-la tourner !</p>
+        <span class="thread-anchor" style="position:absolute;left:58%;bottom:12%;width:2px;height:2px"></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="chez" id="atelier" aria-labelledby="t-atelier">
+    <div class="wrap">
+      <div class="chez-text reveal">
+        <span class="hand kicker">Chez Fabienne</span>
+        <h2 class="h2" id="t-atelier">Ici, on tisse sans se presser</h2>
+        <p class="body">Fabienne est tisserande. Elle accueille deux ou trois personnes à la fois dans son atelier du lieu-dit Thiercelieux : chacun son métier, et tout le temps qu'il faut pour poser ses questions.</p>
+        <p class="body">On commence par choisir ses laines, épaisses, bouclées, aux couleurs franches. Puis on monte sa chaîne, on l'enfile, et le motif naît rang après rang : un carreau bleu jean, une rayure rouille, un plaid couleur de terre.</p>
+        <p class="quote">Pas besoin de savoir tisser. On vient seul, à deux, ou avec quelqu'un qu'on aime.</p>
+      </div>
+      <div class="wall reveal">
+        <figure class="polaroid"><img src="assets/img/tissage-ecossais-indigo-sq.jpg" alt="Tissage à carreaux bleu jean, traversé de rayures moutarde et écru, encore sur le métier" width="252" height="252" loading="lazy" decoding="async" data-source="client" data-subject="tissage de l'atelier"><figcaption>Carreaux indigo</figcaption></figure>
+        <figure class="polaroid"><img src="assets/img/tissage-rouille-sq.jpg" alt="Tissage rouille et terre cuite à fils bouclés, avec une bande vert mousse et une rayure rouge" width="252" height="252" loading="lazy" decoding="async" data-source="client" data-subject="tissage de l'atelier"><figcaption>Rouille &amp; mousse</figcaption></figure>
+        <figure class="polaroid"><img src="assets/img/plaid-taupe-sq.jpg" alt="Plaid tissé taupe et kaki, rayé d'écru et de moutarde" width="252" height="252" loading="lazy" decoding="async" data-source="client" data-subject="tissage de l'atelier"><figcaption>Le plaid</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="metier" id="essayer" aria-labelledby="t-essayer">
+    <div class="wrap">
+      <div class="metier-text reveal">
+        <span class="hand kicker">À vous de jouer</span>
+        <h2 class="h2" id="t-essayer">Tissez vos premiers rangs</h2>
+        <p class="body">Choisissez une laine, lancez la navette et regardez le tissu monter. À l'atelier, c'est le même geste, sur un vrai métier, avec la laine entre les doigts.</p>
+        <p class="body">Ce petit métier vous montre le principe : la chaîne tendue de haut en bas, la trame qui passe dessus, dessous, et les couleurs qui font le motif.</p>
+      </div>
+      <div class="loom reveal">
+        <div class="loom-frame"><canvas id="loom" width="500" height="400" role="img" aria-label="Métier à tisser : les rangs que vous tissez s'ajoutent du bas vers le haut"></canvas></div>
+        <div class="loom-controls">
+          <div class="swatches" role="group" aria-label="Couleur de la laine">
+            <button class="swatch" type="button" style="--c:#c8743f" data-c="#c8743f" aria-pressed="true" aria-label="Laine rouille"></button>
+            <button class="swatch" type="button" style="--c:#e6b25e" data-c="#e6b25e" aria-pressed="false" aria-label="Laine miel"></button>
+            <button class="swatch" type="button" style="--c:#d08a8c" data-c="#d08a8c" aria-pressed="false" aria-label="Laine vieux rose"></button>
+            <button class="swatch" type="button" style="--c:#3f5f86" data-c="#3f5f86" aria-pressed="false" aria-label="Laine bleu jean"></button>
+            <button class="swatch" type="button" style="--c:#7d8a4a" data-c="#7d8a4a" aria-pressed="false" aria-label="Laine vert mousse"></button>
+            <button class="swatch" type="button" style="--c:#f4e7d7" data-c="#f4e7d7" aria-pressed="false" aria-label="Laine écrue"></button>
+          </div>
+          <div class="loom-actions">
+            <button class="btn" type="button" id="shuttle">Lancer la navette</button>
+            <button class="btn ghost" type="button" id="unweave">Recommencer</button>
+          </div>
+        </div>
+        <p class="loom-msg hand" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="stages" id="stages" aria-labelledby="t-stages">
+    <div class="wrap">
+      <div class="stages-head reveal">
+        <div>
+          <span class="hand kicker">Les formules</span>
+          <h2 class="h2" id="t-stages">Trois façons de s'y mettre</h2>
+        </div>
+        <p class="body">Toutes les formules sont des initiations : aucun besoin de savoir tisser. Inscriptions ouvertes pour le 1<sup>er</sup> trimestre 2027.</p>
+      </div>
+      <ul class="cards">
+        <li class="card reveal">
+          <div class="weave"><canvas data-plaid="indigo" aria-hidden="true"></canvas></div>
+          <div class="card-body">
+            <span class="tag">Le grand stage</span>
+            <h3>Métier à envergeur</h3>
+            <p class="price">250 €<small>les 2 jours</small></p>
+            <ul><li>Fournitures comprises</li><li>Vous ourdissez, enfilez et tissez</li><li>Vous repartez avec votre création</li></ul>
+            <div class="card-cta"><a class="btn" href="#reserver" data-formule="Métier à envergeur, 2 jours (250 €)">Réserver ce stage</a></div>
+          </div>
+        </li>
+        <li class="card reveal">
+          <div class="weave"><canvas data-plaid="rouille" aria-hidden="true"></canvas></div>
+          <div class="card-body">
+            <span class="tag moss">À la journée</span>
+            <h3>Cadre à tisser</h3>
+            <p class="price">80 €<small>par jour</small></p>
+            <ul><li>Cadre multi-craft de 64&nbsp;×&nbsp;49&nbsp;cm</li><li>Idéal pour une première fois</li><li>Vous repartez avec votre petite création</li></ul>
+            <div class="card-cta"><a class="btn" href="#reserver" data-formule="Cadre à tisser, à la journée (80 €)">Réserver ce stage</a></div>
+          </div>
+        </li>
+        <li class="card reveal">
+          <div class="weave"><canvas data-plaid="plaid" aria-hidden="true"></canvas></div>
+          <div class="card-body">
+            <span class="tag rose">Pour venir à deux</span>
+            <h3>Accompagnant</h3>
+            <p class="price">60 €<small>par jour</small></p>
+            <ul><li>Initiation et pratique aux côtés d'un stagiaire</li><li>Sans création personnelle à emporter</li><li>Parfait pour partager le moment</li></ul>
+            <div class="card-cta"><a class="btn" href="#reserver" data-formule="Accompagnant, à la journée (60 €)">Réserver ce stage</a></div>
+          </div>
+        </li>
+      </ul>
+      <div class="programme reveal">
+        <h3>Au programme des deux jours sur métier à envergeur</h3>
+        <ol class="steps">
+          <li>Initiation au tissage</li>
+          <li>Découverte du métier à tisser</li>
+          <li>Ourdissage d'une chaîne sur métier à envergeur</li>
+          <li>Enfilage</li>
+        </ol>
+      </div>
+      <p class="notes reveal"><span class="chip"><i></i><b>2 à 3 personnes</b> maximum par stage</span><span class="chip">Dates au choix, en semaine comme le week‑end</span><span class="chip">Acompte à l'inscription, par virement ou chèque</span></p>
+    </div>
+  </section>
+
+  <section class="lieu" id="lieu" aria-labelledby="t-lieu">
+    <div class="wrap">
+      <div class="lieu-photo reveal">
+        <img src="assets/img/photo-f97407170-960.jpg" srcset="assets/img/photo-f97407170-500.jpg 500w, assets/img/photo-f97407170-960.jpg 960w, assets/img/photo-f97407170.jpg 1280w" sizes="(max-width: 1023px) 100vw, 640px" alt="Métier à tisser en bois dans une pièce claire, un tissage rouge sur la chaîne" width="960" height="1200" loading="lazy" decoding="async" data-source="stand-in" data-subject="métier à tisser">
+      </div>
+      <div class="lieu-text reveal">
+        <span class="hand kicker">Le lieu</span>
+        <h2 class="h2" id="t-lieu">L'atelier, à la campagne</h2>
+        <p class="place"><a href="https://www.openstreetmap.org/search?query=Thiercelieux%2C%20Seine-et-Marne"><span class="u">Lieu-dit <em>Thiercelieux</em>, <span class="nw">Seine-et-Marne</span></span></a></p>
+        <p class="body">Les stages ont lieu à La Tisserande, l'atelier de Fabienne, dans la campagne de Seine-et-Marne. Les métiers et les cadres vous attendent, la laine aussi pour le grand stage.</p>
+        <div class="mini">
+          <img src="assets/img/photo-f146043397-500.jpg" alt="Deux navettes en bois chargées de fil rose et jaune" width="500" height="376" loading="lazy" decoding="async" data-source="stand-in" data-subject="navettes">
+          <img src="assets/img/photo-f126893638-500.jpg" alt="Panier de pelotes de laine rouge, moutarde et orange" width="500" height="376" loading="lazy" decoding="async" data-source="stand-in" data-subject="laine">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="reserver" id="reserver" aria-labelledby="t-reserver">
+    <div class="wrap">
+      <div class="reserver-text reveal">
+        <span class="hand kicker">On vous attend</span>
+        <h2 class="h2" id="t-reserver">Réserver vos dates</h2>
+        <p class="body">Vous choisissez vos dates, en semaine comme le week‑end. Inscriptions ouvertes pour le 1<sup>er</sup> trimestre 2027.</p>
+        <ol class="how">
+          <li><b>1</b><span>Indiquez la formule, vos dates et le nombre de personnes.</span></li>
+          <li><b>2</b><span>Fabienne vous répond par e-mail pour fixer le stage.</span></li>
+          <li><b>3</b><span>Un acompte confirme l'inscription, par virement bancaire ou chèque.</span></li>
+        </ol>
+        <p class="mail-direct">Vous préférez écrire directement&nbsp;? <a href="mailto:fabienne.liebon@gmail.com">fabienne.liebon@gmail.com</a></p>
+      </div>
+      <form class="booking reveal" id="booking" data-to="fabienne.liebon@gmail.com" novalidate>
+        <p class="booking-title">Votre demande</p>
+        <div class="field"><label for="f-nom">Prénom et nom</label><input id="f-nom" name="nom" autocomplete="name" required><p class="err" aria-live="polite"></p></div>
+        <div class="field"><label for="f-email">E-mail</label><input id="f-email" name="email" type="email" autocomplete="email" required><p class="err" aria-live="polite"></p></div>
+        <div class="field full"><label for="f-formule">Formule</label>
+          <select id="f-formule" name="formule" required>
+            <option>Métier à envergeur, 2 jours (250 €)</option>
+            <option>Cadre à tisser, à la journée (80 €)</option>
+            <option>Accompagnant, à la journée (60 €)</option>
+          </select><p class="err" aria-live="polite"></p></div>
+        <div class="field"><label for="f-personnes">Nombre de personnes</label>
+          <select id="f-personnes" name="personnes" required><option>1</option><option>2</option><option>3</option></select><p class="err" aria-live="polite"></p></div>
+        <div class="field"><label for="f-dates">Dates souhaitées</label><input id="f-dates" name="dates" required><p class="err" aria-live="polite"></p></div>
+        <div class="field full"><label for="f-message">Un mot pour Fabienne (facultatif)</label><textarea id="f-message" name="message"></textarea></div>
+        <div class="submit">
+          <button class="btn" type="submit" data-thread-end>Envoyer ma demande <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
+          <p class="note">Votre messagerie s'ouvre avec la demande déjà rédigée : il ne reste qu'à l'envoyer.</p>
+        </div>
+        <p class="sent" tabindex="-1" hidden>Votre messagerie s'est ouverte avec la demande prête à partir. Si rien ne s'est passé, écrivez à fabienne.liebon@gmail.com.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing">
+  <div class="wrap grid">
+    <div class="footer-brand">
+      <span class="brand-name">Atelier du Tissage<small>La Tisserande</small></span>
+      <p>Stages de tissage en tout petit groupe, lieu-dit Thiercelieux, Seine-et-Marne.</p>
+    </div>
+    <div class="footer-col"><h3>Le site</h3><a href="#atelier"><span class="u">L'atelier</span></a><a href="#essayer"><span class="u">Essayer</span></a><a href="#stages"><span class="u">Les formules</span></a></div>
+    <div class="footer-col"><h3>Contact</h3><a href="mailto:fabienne.liebon@gmail.com"><span class="u">fabienne.liebon@gmail.com</span></a><a href="#reserver"><span class="u">Réserver un stage</span></a></div>
+    <p class="big" aria-hidden="true">La Tisserande</p>
+    <p class="credits">Photos des tissages : l'atelier. Autres photos : Wikimedia Commons, <a href="credits.html">voir les crédits</a>.</p>
+  </div>
+</footer>
+
+<script src="assets/app.js?v=12" defer></script>
+<script type="module" src="assets/pelote3d.js?v=11"></script>
+</body>
+</html>
