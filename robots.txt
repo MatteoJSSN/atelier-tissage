@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://latisserande77.fr/sitemap.xml
